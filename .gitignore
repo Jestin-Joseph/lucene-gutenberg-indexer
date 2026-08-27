@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Lucene generated index
+index/
+
+# Dataset
+data/
+
+# Results / benchmark output
+results/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+.metals/
