@@ -7,6 +7,13 @@ import java.util.Scanner;
  */
 public class App {
     public static void main(String[] args) throws Exception {
+
+        if (args.length < 1) {
+            System.out.println("Usage: <thread-count>");
+            return;
+        }
+
+        int threadCount = Integer.parseInt(args[0]);
         Scanner scanner = new Scanner(System.in);
 
         while (true) {
@@ -25,7 +32,7 @@ public class App {
 
                     Indexer indexer = new Indexer("index");
 
-                    indexer.indexDirectory(directoryPath);
+                    indexer.indexDirectory(directoryPath, threadCount);
 
                     indexer.close();
 
@@ -52,7 +59,6 @@ public class App {
                 default:
                     System.out.println("Invalid option.");
             }
-
 
         }
     }
